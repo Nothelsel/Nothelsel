@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="left">Hey, I'm Seb 👋</h1>
 
-<!--
-**Nothelsel/Nothelsel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left"> Co-founder and CPO of <a href="https://circular.fi"><b>Circular</b></a>, Solana trading infrastructure that pays traders back.<br/> Product engineer focused on data infrastructure, low-latency execution and MEV on Solana. </p>
 
-Here are some ideas to get you started:
+<p align="left"> <a href="https://circular.fi"><img src="https://img.shields.io/badge/circular.fi-0D1117?style=for-the-badge&logo=solana&logoColor=14F195" alt="circular.fi" /></a> <a href="https://landfast.io"><img src="https://img.shields.io/badge/landfast.io-0D1117?style=for-the-badge" alt="landfast.io" /></a> <a href="https://x.com/SebAtCircular"><img src="https://img.shields.io/badge/@SebAtCircular-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @SebAtCircular" /></a> </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What we build at Circular
+<p align="left"> We came to Solana in 2023 as arbitrageurs. No tool could track our own bots, so we built one and opened it to everyone. Today Circular is one stack for Solana's trading apps: data, streams, landing, and a layer that pays traders back the arbitrage their swaps create. </p>
+
+<table> <tr> <td><a href="https://circular.fi"><b>Circular Analytics</b></a></td> <td>Solana's largest public MEV analytics dashboard: what each transaction did to the market, the arbitrage it created, who captured it and at what profit.</td> </tr> <tr> <td><a href="https://landfast.io"><b>FAST</b></a></td> <td>0-slot transaction landing from Amsterdam, Frankfurt and New York, with median landing in the same slot.</td> </tr> <tr> <td><b>Monetization Layer</b></td> <td>Platforms share their order flow before it lands. We simulate each trade against live pool state, backrun it in the same block, and split the profit on-chain between the trader's cashback and the platform.</td> </tr> <tr> <td><b>Replay</b></td> <td>The exact account state any recent transaction executed against.</td> </tr> <tr> <td><b>Comet</b></td> <td>Yellowstone-compatible gRPC stream.</td> </tr> <tr> <td><b>Preconfirmations</b></td> <td>Order flow from partner validators before it executes.</td> </tr> </table>
+
+What I work on
+High-throughput indexing pipelines on Solana: Geyser and gRPC into ClickHouse, ~200 ms block latency
+Transaction simulation against live state, landing latency and execution
+MEV data: measuring who captures the value each trade creates
+Stack
+Languages <p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" title="Rust" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36" /> </p>
+
+Solana and data <p align="left"> <img src="https://cdn.simpleicons.org/solana/14F195" alt="Solana" title="Solana" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clickhouse/clickhouse-original.svg" alt="ClickHouse" title="ClickHouse" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /> </p>
+
+Backend, frontend and infra <p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36" /> </p>
+
+<p align="left"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Nothelsel&theme=github-dark-blue&hide_border=true" /> <img src="https://streak-stats.demolab.com/?user=Nothelsel&hide_border=true" alt="GitHub streak" /> </picture> </p>
